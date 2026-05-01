@@ -1,0 +1,4 @@
+﻿upload_id,timestamp,date,time,timezone,utc_offset,branch,remote,commit_message,pull_first,total_files,total_additions,total_deletions,file_path,old_path,change_type,git_status,additions,deletions,is_binary,script
+20260501064925-8b22f2e1,2026-05-01T06:49:25+03:00,2026-05-01,06:49:25,Egypt Daylight Time,+0300,main,origin,Update project files,false,3,246,0,.gitignore,,modified,M,221,0,false,upload.py
+20260501064925-8b22f2e1,2026-05-01T06:49:25+03:00,2026-05-01,06:49:25,Egypt Daylight Time,+0300,main,origin,Update project files,false,3,246,0,LICENSE,,added,A,21,0,false,upload.py
+20260501064925-8b22f2e1,2026-05-01T06:49:25+03:00,2026-05-01,06:49:25,Egypt Daylight Time,+0300,main,origin,Update project files,false,3,246,0,README.md,,modified,M,4,0,false,upload.py

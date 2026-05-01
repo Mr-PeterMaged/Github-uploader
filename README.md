@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gito
 
 A small Python CLI toolkit for initializing a local folder as a Git repository, connecting it to GitHub, and pushing updates with a CSV audit log.
@@ -339,3 +340,6 @@ Demo link:
 ```md
 [Live demo or repository walkthrough](https://example.com)
 ```
+=======
+# Github-uploader
+>>>>>>> 3511fa2459add3755a8da78b828563b4eaaeecfb
